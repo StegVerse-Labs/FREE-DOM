@@ -1,0 +1,51 @@
+{
+  "manifest_version": "stegverse.evidence-manifest.v1",
+  "evidence_id": "EVID-FREEDOM-RUN-534a51fe0619cbf4c10f209d",
+  "producer_node_id": "StegVerse-Labs/FREE-DOM",
+  "created_at": "2026-12-01T10:42:27.412977Z",
+  "artifact": {
+    "media_type": "application/vnd.stegverse.search-run+json",
+    "content_hash": "sha256:534a51fe0619cbf4c10f209d04f6e32d89659c8879586cc02c05ed1f4d1bd9e9",
+    "size_bytes": 596,
+    "source_pointer": "data/logs/ai_agent/agent_run_20261201T103802Z.jsonl",
+    "custody": "producer-local"
+  },
+  "provenance": {
+    "origin_type": "derived-artifact",
+    "origin_pointer": "data/logs/ai_agent/agent_run_20261201T103802Z.jsonl",
+    "publisher_or_issuer": "StegVerse-Labs/FREE-DOM",
+    "author_or_actor": "github-actions:FREE-DOM-ai-search-agent",
+    "published_at": null,
+    "event_time_start": "2026-12-01T10:38:02.610301Z",
+    "event_time_end": "2026-12-01T10:42:27.412977Z",
+    "captured_at": "2026-12-01T10:42:27.412977Z",
+    "discovery_method": "FREE-DOM bounded public OSINT sweep",
+    "discovery_run_id": "20261201T103802Z",
+    "executed_commit": "24d09af0c783b127d4891515504d1e4ffd4c7954"
+  },
+  "subjects": [
+    {
+      "subject_id": "artifact:search-run:20261201t103802z",
+      "subject_type": "artifact",
+      "display_name": "FREE-DOM search run 20261201T103802Z",
+      "identity_posture": "public-confirmed"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLAIM-RUN-EXECUTED-8667a1427c965ca9f2d813c4",
+      "claim_role": "observes",
+      "claim_text": "FREE-DOM public OSINT sweep 20261201T103802Z executed under recorded scope",
+      "claim_text_hash": "sha256:8667a1427c965ca9f2d813c47918dbacf211c5acb29801acd181b23262ac483e",
+      "scope": "Execution and recorded result only; no absence or truth inference."
+    }
+  ],
+  "source_posture": "primary",
+  "privacy_posture": {
+    "classification": "public",
+    "public_derivative_allowed": true,
+    "redactions_required": []
+  },
+  "supersedes_manifest_id": null,
+  "manifest_hash": "sha256:0dbb4e47bab3824dbe3e344fa0714bb1b648cb1522f9c047775aa247fb2cd530"
+}
