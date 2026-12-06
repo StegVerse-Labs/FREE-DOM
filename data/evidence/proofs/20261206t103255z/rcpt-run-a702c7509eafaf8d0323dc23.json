@@ -1,0 +1,11 @@
+{
+  "proof_version": "stegverse.merkle-inclusion-proof.v1",
+  "batch_id": "BATCH-FREEDOM-20261206t103255z",
+  "batch_hash": "sha256:e3d220bb9717ba0a4835c709558ff381096ca457a2b89bf792768613c4732f8a",
+  "merkle_root": "sha256:483029dde0b6bf25b9cde2c5bcf594510bdc7068579ad3912ab653e0da36d06d",
+  "receipt_id": "RCPT-RUN-a702c7509eafaf8d0323dc23",
+  "receipt_hash": "sha256:483029dde0b6bf25b9cde2c5bcf594510bdc7068579ad3912ab653e0da36d06d",
+  "leaf_index": 0,
+  "siblings": [],
+  "proof_hash": "sha256:3e5bd5ea68109c3d0210b06a7b31228fb4ba0455b1797529382dbecadbb82fd7"
+}
