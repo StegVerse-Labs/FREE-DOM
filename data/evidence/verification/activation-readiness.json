@@ -93,7 +93,7 @@
     }
   ],
   "failures": [],
-  "generated_at": "2026-12-12T10:33:17.129131Z",
+  "generated_at": "2026-12-13T10:33:45.100881Z",
   "result": "PASS",
   "schema": "stegverse.free-dom.activation-readiness.v1",
   "verified_files_sha256": {
