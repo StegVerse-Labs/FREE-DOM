@@ -1,0 +1,16 @@
+{
+  "batch_version": "stegverse.evidence-merkle-batch.v1",
+  "batch_id": "BATCH-FREEDOM-20261224t103410z",
+  "producer_node_id": "StegVerse-Labs/FREE-DOM",
+  "created_at": "2026-12-24T10:38:30.571178Z",
+  "hash_algorithm": "sha256",
+  "leaf_order": "lexicographic-receipt-id",
+  "leaf_receipt_hashes": [
+    "sha256:05dfdfe0a9c250b6b23542e9e89ae9204159189da4e2339cb378715600e59a09"
+  ],
+  "merkle_root": "sha256:05dfdfe0a9c250b6b23542e9e89ae9204159189da4e2339cb378715600e59a09",
+  "previous_batch_hash": "sha256:2f33e1c92f507fb5a1d6a2639b7d7762886806b55162e50ce61a8a2b6e792a45",
+  "checkpoint_ref": "data/evidence/merkle/20261223t103305z.json",
+  "batch_hash": "sha256:7aa9b808a517b19fb519f3722875f4a75b517b0f77b2c0b6dca44a90c9de402e",
+  "signature": null
+}
